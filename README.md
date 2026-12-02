@@ -4,9 +4,9 @@
 
 여행자는 필요한 시설을 선택해 장소를 좁힌 뒤 추천 근거를 읽습니다. 마음에 드는 장소를 일정에 담으면 지도에서도 위치를 확인할 수 있고, 예시 여행집을 열어 다른 코스도 살펴볼 수 있습니다. 한국관광공사 관광데이터 활용 공모전 참가작입니다(미수상).
 
-<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지"></a>
 
-[시연 영상 재생 · MP4](docs/demo/walkthrough.mp4) · 실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지
+[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · 실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지
 
 [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
 
