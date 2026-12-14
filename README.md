@@ -1,42 +1,44 @@
 # W.A.V.E · 경남 무장애 여행 플래너
 
-휠체어를 이용하는 여행자에게는 유명한 관광지 목록보다 ‘내가 들어갈 수 있는가’가 먼저입니다. W.A.V.E는 경남 관광지의 편의시설 정보를 확인하고, 갈 수 있는 장소를 골라 일정과 지도에 담는 여행 플래너입니다.
+휠체어를 이용하는 여행자에게는 유명한 관광지 목록보다 "내가 들어갈 수 있는가"가 먼저입니다. W.A.V.E는 경남 관광지의 편의시설 정보를 확인하고, 갈 수 있는 장소를 골라 일정과 지도에 담는 여행 플래너입니다. 한국관광공사 관광데이터 활용 공모전 참가작입니다.
 
-여행자는 필요한 시설을 선택해 장소를 좁힌 뒤 추천 근거를 읽습니다. 마음에 드는 장소를 일정에 담으면 지도에서도 위치를 확인할 수 있고, 예시 여행집을 열어 다른 코스도 살펴볼 수 있습니다. 한국관광공사 관광데이터 활용 공모전 참가작입니다(미수상).
+<img src="docs/demo/walkthrough.gif" width="700" alt="편의시설 선택부터 여행 일정 저장까지 웹 서비스 시연">
 
-<img src="docs/demo/walkthrough.gif" width="700" alt="실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지">
+[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
 
-[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · 실제 웹 시연 · 편의시설 선택부터 여행 일정 저장까지
+`TypeScript` · `React` · `Vite` · `PostgreSQL (Neon)` · `Leaflet` · `Vercel`
 
-[서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
+| 항목 | 내용 |
+| --- | --- |
+| 기간 | 2026년 8월 ~ 9월 (제 PR은 8월 18일부터 9월 28일까지) |
+| 형태 | 공모전 팀 프로젝트 |
+| 맡은 부분 | 화면 개선, 접근성 보완, AI 도우미 나루 화면, 시연 데이터 |
 
-## 여행 한 건이 만들어지는 과정
+## 주요 기능
 
-1. **갈 곳 고르기.** 여행자가 필요한 편의시설을 정하고 관광지 정보를 살핍니다. 방문 가능성을 판단하는 데 필요한 정보가 장소 선택의 출발점입니다.
-2. **일정 짜기.** 고른 장소를 날짜별 일정에 담고 방문 순서를 봅니다. 한 곳을 빼거나 바꾸면 지도에서 선택한 장소와 경로도 그 일정에 맞아야 합니다.
-3. **다시 열고 나누기.** 저장한 여행을 다시 열거나 여행집에서 다른 코스를 둘러봅니다. AI 도우미 나루가 제안한 변경도 일정과 지도에서 결과를 확인할 수 있습니다.
+| 기능 | 설명 |
+| --- | --- |
+| 여행지 찾기 | 경남 지역과 필요한 편의 조건으로 장소를 좁히고, 공식 편의정보와 추천 근거를 확인합니다. |
+| 일정과 지도 | 날짜·방문 순서를 편집하고, 지도에서 장소와 이동 경로를 함께 봅니다. 저장하고 공유할 수 있습니다. |
+| 여행 도우미 나루 | 같은 일정을 대화로 편집합니다. 일정·지도·저장 화면에 연결된 여행 도구가 28개 있습니다. |
+| 여행 기록 | 예시 여행집, 사진 코스, 커뮤니티 후기를 열어 볼 수 있습니다. |
 
-로컬 브라우저에서는 고정된 도구 응답을 사용해 일정·지도 동기화와 나루의 작업 완료 처리를 데스크톱·모바일 총 20개 사례로 확인했습니다. 실제 관광지의 당일 시설 운영 여부와 외부 AI의 실시간 답변은 이 검증 범위 밖입니다. [관광지](features/tourism) · [일정](features/planner) · [저장된 여행](features/trips)
+## 내가 한 일
 
-## 황대겸이 연결한 여행 흐름
+[팀 저장소](https://github.com/jeongiryang/wave-barrier-free-gyeongnam)에서 제가 올린 PR 44개가 병합되었습니다. 주요 작업은 다음과 같습니다.
 
-1. **찾기** · 필요한 편의시설로 여행지를 좁히고, 추천 근거를 확인합니다.
-2. **계획하기** · 여행 도구 28개를 일정·지도·저장 화면에 연결했습니다. 화면을 오갈 때도 입력한 내용과 여행 상태가 이어집니다.
-3. **둘러보기** · 로그인 전에도 예시 일정 5건과 사진 코스 3건을 확인할 수 있도록 시연 데이터를 연결했습니다.
+| 영역 | 내용 |
+| --- | --- |
+| 화면 구조 | 플래너를 4단계 여정으로 단순화 ([#220](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/220)), 인트로와 디자인 시스템 도입 ([#15](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/15)) |
+| 접근성 | 어두운 화면의 대비 복원, 44px 조작 영역, 입력 오류와 입력칸 연결 등 ([#189](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/189)~[#206](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/206)) |
+| 나루 | 모바일 키보드 대응과 대화 중심 화면 ([#692](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/692)), 나루의 여행 도구 28개를 일정·지도·저장 화면에 연결 ([#742](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742)) |
+| 시연 데이터 | 커뮤니티 시연 글 360개와 댓글 720개 ([#678](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/678)), 예시 일정 5건과 사진 코스 3건 ([#752](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)) |
 
-[여행 도구 연결 PR #742](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/742) · [시연 데이터 PR #752](https://github.com/jeongiryang/wave-barrier-free-gyeongnam/pull/752)
+일정에서 장소를 빼면 지도의 도착지도 함께 바뀌어야 합니다. 이를 사용자가 수정하는 경로 그대로 검사하는 브라우저 테스트가 있습니다. [일정과 지도 경로 테스트](e2e/itinerary-route-sync.spec.ts)
 
-## 일정에서 장소를 빼면 지도는 어디를 가리켜야 할까요?
+## 실행 방법
 
-경남도립미술관과 용지호수공원을 담은 여행자가 호수공원 방문을 취소하는 경우를 생각했습니다. 시간표에서 장소를 지웠는데 지도에 예전 목적지가 남아 있으면, 여행자는 취소한 장소로 가는 경로를 따라가게 됩니다. 특히 편의시설을 확인하고 고른 코스에서는 일정과 지도에 같은 장소가 남아 있어야 합니다.
-
-이 상황을 다루는 브라우저 테스트는 지도의 도착지가 **용지호수공원**인 것을 먼저 확인합니다. 이어 시간표의 편집 창에서 호수공원을 빼고 지도를 다시 열어, 도착지가 남은 장소인 **경남도립미술관**으로 바뀌는지 확인합니다. 장소 이름을 두 화면에 각각 출력하는 것보다, 일반 사용자가 수정하는 경로를 그대로 거친 뒤 두 화면의 상태를 비교하는 것이 이 검사의 핵심입니다. [일정과 지도 경로를 대조하는 테스트](e2e/itinerary-route-sync.spec.ts)
-
-여행 도우미 **나루**에서 저장을 요청했을 때는 또 다른 경계가 있습니다. 로그인 상태를 확인하는 동안 저장 버튼을 잠시 비활성화하고, 확인이 끝나면 실제 저장 조작으로 이어지게 합니다. 기다리던 사용자가 이미 질문 입력을 재개했다면 커서를 가로채지 않는 경우까지 검사합니다. [나루의 저장·날짜·일정 도구 테스트](e2e/naru-tool-completion.spec.ts)
-
-## 웹 앱 빌드
-
-Node.js 24에서 아래 빌드를 확인했습니다. 직접 경로를 탐색하려면 개발 서버를 열고 터미널에 표시되는 주소로 접속합니다. 운영 데이터가 연결된 예시 여행 코스는 위의 서비스 체험에서 열 수 있습니다.
+Node.js 22.13 이상이 필요합니다. Node.js 24에서 의존성 설치와 빌드가 끝나는 것, 개발 서버가 시작되어 첫 화면이 응답하는 것을 확인했습니다.
 
 ```sh
 npm ci
@@ -44,4 +46,21 @@ npm run build
 npm run dev
 ```
 
-[팀 원본 저장소](https://github.com/jeongiryang/wave-barrier-free-gyeongnam) · [기존 팀 README](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/5b27317ebd316041beec515ec89387e72473e253/README.md)
+관광공사 API 키, DB, AI 서버 주소 등은 `.env.example`에 있는 환경 변수로 설정합니다. 키 없이 실행한 상태에서 데이터 화면이 어떻게 나오는지는 확인하지 못했습니다. 키가 연결된 화면은 [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)에서 볼 수 있습니다.
+
+## 구조
+
+```text
+app/        화면 라우트 (planner, travel-book, community, photo-course 등)
+features/   기능별 화면 로직 (tourism, planner, trips, community)
+server/     서버 로직 (tourism, assistant, trips, transport, weather)
+e2e/        Playwright 브라우저 테스트
+tests/      단위 테스트
+migrations/ DB 마이그레이션
+docs/       설계·운영 문서와 시연 영상
+```
+
+## 참고
+
+- 팀 원본 저장소: [jeongiryang/wave-barrier-free-gyeongnam](https://github.com/jeongiryang/wave-barrier-free-gyeongnam)
+- 기존 팀 README: [보기](https://github.com/unknownamed/wave-barrier-free-gyeongnam/blob/5b27317ebd316041beec515ec89387e72473e253/README.md)
