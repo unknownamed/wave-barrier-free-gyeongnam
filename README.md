@@ -2,9 +2,9 @@
 
 휠체어를 이용하는 여행자에게는 유명한 관광지 목록보다 "내가 들어갈 수 있는가"가 먼저입니다. W.A.V.E는 경남 관광지의 편의시설 정보를 확인하고, 갈 수 있는 장소를 골라 일정과 지도에 담는 여행 플래너입니다. 한국관광공사 관광데이터 활용 공모전 참가작입니다.
 
-<img src="docs/demo/walkthrough.gif" width="700" alt="편의시설 선택부터 여행 일정 저장까지 웹 서비스 시연">
+<img src="docs/demo/walkthrough.gif" width="700" alt="지역과 필요한 편의시설을 고르고 추천 장소를 담아 하루 일정과 이동 경로를 만드는 시연">
 
-[시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
+시연은 시험용 장소 자료로 실행했습니다. [시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
 
 `TypeScript` · `React` · `Vite` · `PostgreSQL (Neon)` · `Leaflet` · `Vercel`
 
