@@ -4,7 +4,7 @@
 
 <img src="docs/demo/walkthrough.gif" width="700" alt="지역과 필요한 편의시설을 고르고 추천 장소를 담아 하루 일정과 이동 경로를 만드는 시연">
 
-시연은 시험용 장소 자료로 실행했습니다. [시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@c31078cf6db507738e440cd87649b668709c6795/docs/demo/walkthrough.mp4) · [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
+시연은 시험용 장소 자료로 실행했습니다. [시연 영상](https://cdn.jsdelivr.net/gh/unknownamed/wave-barrier-free-gyeongnam@298386ea7111d902d7fcbf532651e9723f9b36bd/docs/demo/walkthrough.mp4) · [서비스 체험](https://wave-barrier-free-gyeongnam.vercel.app/)
 
 `TypeScript` · `React` · `Vite` · `PostgreSQL (Neon)` · `Leaflet` · `Vercel`
 
